@@ -1,18 +1,13 @@
 # NexoLive Web
 
-Sitio oficial de NexoLive, preparado para GitHub Pages.
+Actualización del sitio de NexoLive con el logo oficial proporcionado por el creador.
 
-## Antes de publicar
-1. Reemplazá los enlaces `https://github.com/` por la URL real del repositorio de NexoLive.
-2. Cuando exista una versión descargable, reemplazá el `href="#"` del botón de descarga por el enlace oficial de GitHub Releases.
-3. Revisá los requisitos y textos para que coincidan con la versión que efectivamente publiques.
+## Actualizar el repositorio GitHub
+1. Descargá y extraé este ZIP.
+2. En el repositorio `nexolive-web`, abrí **Add file → Upload files**.
+3. Subí `index.html`, `styles.css` y `logo.webp` a la raíz del repositorio, reemplazando los archivos existentes cuando GitHub lo indique.
+4. Confirmá con **Commit changes**.
 
-## Publicar en GitHub Pages
-En el repositorio `nexolive-web`:
-1. Subí `index.html`, `styles.css` y este `README.md` a la raíz.
-2. Entrá en **Settings → Pages**.
-3. En **Build and deployment**, elegí **Deploy from a branch**.
-4. Elegí la rama `main` y la carpeta `/ (root)`.
-5. Guardá. GitHub mostrará la dirección del sitio cuando termine de publicarlo.
+El archivo `logo.webp` se utiliza en la cabecera, el pie de página, la sección del proyecto y como favicon.
 
-La web es estática: no necesita servidor ni base de datos.
+Nota: los enlaces a GitHub y descarga siguen siendo provisionales y deben conectarse a los repositorios/releases oficiales antes de anunciar descargas públicas.
