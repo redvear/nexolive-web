@@ -1,0 +1,16 @@
+IMPORTANTE: estos archivos deben quedar en la RAIZ del repositorio nexolive-web, al mismo nivel que el README.md.
+
+1. Abri el repositorio y entra en Code.
+2. Si ves una carpeta llamada nexolive-web-update, podes eliminarla (entra en ella y usa ... / Delete directory si aparece; si no, dejala, no afecta al sitio).
+3. En la raiz del repositorio, usa Add file > Upload files.
+4. Abri ESTA carpeta local y arrastra directamente index.html, styles.css y logo.webp (NO arrastres la carpeta completa).
+5. GitHub debe indicar que index.html y styles.css se van a actualizar/reemplazar, y logo.webp se agregara.
+6. Commit changes.
+7. Espera a que Pages publique y recarga el sitio con Ctrl+F5.
+
+No subas estos archivos dentro de otra carpeta. La ubicacion correcta es:
+/ (raiz)
+  index.html
+  styles.css
+  logo.webp
+  README.md
